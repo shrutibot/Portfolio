@@ -1,0 +1,33 @@
+.skills { padding: 7rem 5rem; background: var(--cream); position: relative; }
+.skills-inner { max-width: 1200px; margin: 0 auto; }
+.skills-header { text-align: center; margin-bottom: 4rem; }
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.2rem;
+}
+.skill-card {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 1.5rem; padding: 1.8rem;
+  backdrop-filter: blur(10px); transition: all 0.3s;
+  position: relative; overflow: hidden;
+}
+.skill-card::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: linear-gradient(90deg, var(--rose), var(--rose2), transparent);
+  transform: scaleX(0); transform-origin: left; transition: transform 0.4s;
+}
+.skill-card:hover { transform: translateY(-4px); border-color: var(--rose2); box-shadow: 0 16px 40px rgba(212,145,155,.12); }
+.skill-card:hover::before { transform: scaleX(1); }
+.skill-card-icon { font-size: 1.8rem; margin-bottom: 1rem; }
+.skill-card-name { font-family: 'Gilda Display', serif; font-size: 1.05rem; margin-bottom: 0.8rem; color: var(--text); }
+.skill-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.stag {
+  font-size: 0.74rem; padding: 0.25rem 0.8rem; border-radius: 50px;
+  background: rgba(212,145,155,.08); border: 1px solid rgba(212,145,155,.18);
+  color: var(--rose); transition: all 0.3s;
+}
+.stag:hover { background: rgba(212,145,155,.15); }
+
+@media (max-width: 900px) { .skills { padding: 4rem 1.5rem; } }

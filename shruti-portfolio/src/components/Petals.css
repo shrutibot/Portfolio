@@ -1,0 +1,20 @@
+.petals-wrap {
+  position: fixed; inset: 0;
+  pointer-events: none; z-index: 0;
+  overflow: hidden;
+}
+.petal {
+  position: absolute;
+  width: var(--ps, 8px);
+  height: var(--ps, 8px);
+  background: #f5dde0;
+  border-radius: 50% 0 50% 0;
+  opacity: 0;
+  animation: petalFall var(--pd, 12s) linear infinite var(--delay, 0s);
+}
+@keyframes petalFall {
+  0%   { transform: translateY(-20px) rotate(0deg); opacity: 0; }
+  10%  { opacity: 0.4; }
+  90%  { opacity: 0.2; }
+  100% { transform: translateY(100vh) rotate(360deg) translateX(var(--dx, 40px)); opacity: 0; }
+}

@@ -1,0 +1,71 @@
+.app { position: relative; }
+
+/* ── Reveal animation ── */
+.reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── Shared section styles ── */
+.section-eyebrow {
+  font-family: 'Great Vibes', cursive;
+  font-size: 1.5rem;
+  color: var(--rose2);
+  margin-bottom: 0.4rem;
+}
+.section-title {
+  font-family: 'Gilda Display', serif;
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  margin-bottom: 1.5rem;
+}
+.section-title em {
+  font-style: italic;
+  color: var(--rose);
+}
+.s-line {
+  width: 45px;
+  height: 1px;
+  background: linear-gradient(90deg, var(--rose), transparent);
+  margin-bottom: 2rem;
+}
+
+/* ── Buttons ── */
+.btn {
+  padding: 0.75rem 2rem;
+  border-radius: 50px;
+  font-family: 'Jost', sans-serif;
+  font-size: 0.82rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: none;
+  transition: all 0.3s;
+  display: inline-block;
+  border: none;
+}
+.btn-rose {
+  background: linear-gradient(135deg, var(--rose), var(--rose2));
+  color: #fff;
+  box-shadow: 0 6px 24px rgba(212,145,155,0.3);
+}
+.btn-rose:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(212,145,155,0.4);
+}
+.btn-outline {
+  background: transparent;
+  color: var(--muted);
+  border: 1px solid var(--border);
+}
+.btn-outline:hover {
+  border-color: var(--rose);
+  color: var(--rose);
+  transform: translateY(-2px);
+}

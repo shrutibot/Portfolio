@@ -1,0 +1,46 @@
+.about { padding: 7rem 5rem; background: var(--cream2); position: relative; }
+
+.about-inner {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 5rem; align-items: center;
+  max-width: 1200px; margin: 0 auto;
+}
+.about-text { color: var(--muted); line-height: 1.95; margin-bottom: 1rem; font-size: 0.97rem; }
+
+.about-interests { margin-top: 2rem; display: flex; flex-direction: column; gap: 0.8rem; }
+.interest-item {
+  display: flex; align-items: center; gap: 1rem;
+  padding: 0.9rem 1.2rem;
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 1rem; backdrop-filter: blur(10px);
+  transition: transform 0.3s, border-color 0.3s;
+}
+.interest-item:hover { transform: translateX(5px); border-color: var(--rose2); }
+.interest-icon { font-size: 1.2rem; width: 36px; text-align: center; }
+.interest-text { font-size: 0.88rem; color: var(--text); }
+
+.about-right-wrap { position: relative; display: flex; justify-content: center; }
+.about-photo-card {
+  width: 300px; border-radius: 2rem; overflow: hidden;
+  border: 1px solid var(--border);
+  box-shadow: 0 20px 60px rgba(180,120,130,.12); position: relative;
+}
+.about-photo-card img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; filter: saturate(.93); }
+.about-photo-caption {
+  position: absolute; bottom: 0; left: 0; right: 0;
+  padding: 2rem 1.5rem 1.2rem;
+  background: linear-gradient(to top, rgba(44,36,32,.6), transparent);
+  font-family: 'Great Vibes', cursive;
+  font-size: 1.3rem; color: rgba(255,255,255,.85); text-align: center;
+}
+.about-deco-blob {
+  position: absolute; width: 280px; height: 280px;
+  background: rgba(212,145,155,.07); border-radius: 50%;
+  top: -40px; right: -40px; filter: blur(40px);
+}
+
+@media (max-width: 900px) {
+  .about { padding: 4rem 1.5rem; }
+  .about-inner { grid-template-columns: 1fr; gap: 3rem; }
+  .about-right-wrap { display: none; }
+}

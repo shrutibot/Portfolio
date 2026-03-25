@@ -1,0 +1,53 @@
+.projects { padding: 7rem 5rem; background: var(--cream2); }
+.projects-inner { max-width: 1200px; margin: 0 auto; }
+.projects-header { text-align: center; margin-bottom: 4rem; }
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.5rem;
+}
+.proj-card {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 1.5rem; overflow: hidden;
+  backdrop-filter: blur(10px); transition: all 0.35s;
+}
+.proj-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 24px 50px rgba(180,120,130,.15);
+  border-color: var(--rose2);
+}
+.proj-thumb {
+  height: 200px; display: flex; align-items: center;
+  justify-content: center; font-size: 3rem;
+  position: relative; overflow: hidden;
+}
+.proj-thumb::after {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(to bottom, transparent 40%, var(--card));
+}
+.pt1 { background: linear-gradient(135deg, #f5e6ea, #ede0f0); }
+.pt2 { background: linear-gradient(135deg, #e6edf5, #dde8e0); }
+.pt3 { background: linear-gradient(135deg, #f5ede6, #f0e8f0); }
+
+.proj-body { padding: 1.5rem 1.8rem 1.8rem; }
+.proj-num {
+  font-family: 'Great Vibes', cursive;
+  font-size: 1.1rem; color: var(--rose2); margin-bottom: 0.4rem;
+}
+.proj-title { font-family: 'Gilda Display', serif; font-size: 1.25rem; margin-bottom: 0.6rem; }
+.proj-desc { color: var(--muted); font-size: 0.87rem; line-height: 1.75; margin-bottom: 1.3rem; }
+.proj-footer { display: flex; justify-content: space-between; align-items: center; }
+.proj-tags { display: flex; gap: 0.4rem; flex-wrap: wrap; }
+.ptag {
+  font-size: 0.7rem; padding: 0.2rem 0.7rem; border-radius: 50px;
+  background: rgba(212,145,155,.07); border: 1px solid rgba(212,145,155,.15);
+  color: var(--rose);
+}
+.proj-link {
+  font-size: 0.78rem; color: var(--muted);
+  text-decoration: none; transition: color 0.3s; letter-spacing: 0.05em;
+}
+.proj-link:hover { color: var(--rose); }
+
+@media (max-width: 900px) { .projects { padding: 4rem 1.5rem; } }

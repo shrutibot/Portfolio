@@ -1,0 +1,16 @@
+.cur {
+  width: 10px; height: 10px;
+  background: var(--rose);
+  border-radius: 50%;
+  position: fixed; top: 0; left: 0;
+  pointer-events: none; z-index: 9999;
+  transition: transform 0.12s;
+}
+.cur-ring {
+  width: 34px; height: 34px;
+  border: 1px solid rgba(212,145,155,0.5);
+  border-radius: 50%;
+  position: fixed; top: 0; left: 0;
+  pointer-events: none; z-index: 9998;
+  transition: width 0.2s, height 0.2s;
+}
